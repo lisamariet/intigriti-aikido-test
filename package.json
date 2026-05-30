@@ -1,0 +1,11 @@
+{
+  "name": "intigriti-aikido-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harmless dummy project for authorized Aikido Intigriti testing.",
+  "type": "module",
+  "scripts": {
+    "test": "node src/app.js"
+  },
+  "dependencies": {}
+}
